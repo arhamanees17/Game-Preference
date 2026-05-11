@@ -19,8 +19,17 @@ npm-debug.log*
 Thumbs.db
 .idea/
 
-# Legacy Python leftovers
+# Legacy Python (archived, not part of current project)
 .venv/
-__pycache__/
+venv/
+src/
+scripts/
+tests/
+run.py
+requirements.txt
 *.pyc
-
+__pycache__/
+QUICK_START.md
+PHASE_IMPLEMENTATION.md
+IMPLEMENTATION_COMPLETE.md
+EXECUTIVE_SUMMARY.md
